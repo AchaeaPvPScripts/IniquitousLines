@@ -17,7 +17,7 @@
                             "type": "regex"
                      }
               ],
-              "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'agoraphobia')"
+              "script": "raiseEvent('iniquity', 'confirm', matches.victim, 'agoraphobia')"
        },
        {
               "name": "Asleep",

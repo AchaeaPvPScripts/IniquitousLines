@@ -14,7 +14,7 @@
             "type":"startOfLine"
           },
           {
-            "pattern":"(?<victim>\\S+) says, \"Afflicting (?<victim>\\S+) with (.+)\\.\"$",
+            "pattern":"(?<caller>\\S+) says, \"Afflicting (?<victim>\\S+) with (?<affs>.+)\\.\"$",
             "type":"regex"
           }
         ],
@@ -24,51 +24,51 @@
             "fireLength": "99",
             "patterns":[
               {
-                "pattern":"^(?<victim>\\S+) swings .+ at (?<victim>\\S+).+with all (?<victim>\\S+) might\\.$",
+                "pattern":"^(?<caller>\\S+) swings .+ at (?<victim>\\S+).+with all \\S+ might\\.$",
                 "type":"regex"
               },
               {
-                "pattern":"^(?<victim>\\S+) slashes into (?<victim>\\S+).+with .+\\.$",
+                "pattern":"^(?<caller>\\S+) slashes into (?<victim>\\S+).+with .+\\.$",
                 "type":"regex"
               },
               {
-                "pattern":"^Lightning-quick, (?<victim>\\S+) jabs (?<victim>\\S+).+with.+\\.$",
+                "pattern":"^Lightning-quick, (?<caller>\\S+) jabs (?<victim>\\S+).+with.+\\.$",
                 "type":"regex"
               },
               {
-                "pattern":"^Lunging forward with long, flashing claws extended, (?<victim>\\S+) tears into (?<victim>\\S+) ruthlessly\\.$",
+                "pattern":"^Lunging forward with long, flashing claws extended, (?<caller>\\S+) tears into (?<victim>\\S+) ruthlessly\\.$",
                 "type":"regex"
               },
               {
-                "pattern":"^(?<victim>\\S+) lunges at (?<victim>\\S+) with long, flashing claws extended, tearing into.+ ruthlessly\\.$",
+                "pattern":"^(?<caller>\\S+) lunges at (?<victim>\\S+) with long, flashing claws extended, tearing into.+ ruthlessly\\.$",
                 "type":"regex"
               },
               {
-                "pattern":"^(?<victim>\\S+) rips into (?<victim>\\S+) with massive, deadly claws\\.$",
+                "pattern":"^(?<caller>\\S+) rips into (?<victim>\\S+) with massive, deadly claws\\.$",
                 "type":"regex"
               },
               {
-                "pattern":"^(?<victim>\\S+) quickly pricks (?<victim>\\S+) with \\S+ dirk\\.$",
+                "pattern":"^(?<caller>\\S+) quickly pricks (?<victim>\\S+) with \\S+ dirk\\.$",
                 "type":"regex"
               },
               {
-                "pattern":"^(?<victim>\\S+) follows up the first attack with another, \\S+ dirk piercing the flesh of (?<victim>\\S+)\\.$",
+                "pattern":"^(?<caller>\\S+) follows up the first attack with another, \\S+ dirk piercing the flesh of (?<victim>\\S+)\\.$",
                 "type":"regex"
               },
               {
-                "pattern":"^(?<victim>\\S+) snaps \\S+ wrist in a practiced motion, bringing .+ back around to strike at (?<victim>\\S+) a second time\\.$",
+                "pattern":"^(?<caller>\\S+) snaps \\S+ wrist in a practiced motion, bringing .+ back around to strike at (?<victim>\\S+) a second time\\.$",
                 "type":"regex" 
               },
               {
-                "pattern":"^(?<victim>\\S+) sinks \\w+ fangs into (?<victim>\\S+)'s body\\.$",
+                "pattern":"^(?<caller>\\S+) sinks \\S+ fangs into (?<victim>\\S+)'s body\\.$",
                 "type":"regex"
               },
               {
-                "pattern":"^(?<victim>\\S+) points an imperious finger at (?<victim>\\S+)\\.$",
+                "pattern":"^(?<caller>\\S+) points an imperious finger at (?<victim>\\S+)\\.$",
                 "type":"regex"
               },
               {
-                "pattern":"^(?<victim>\\S+) stares at (?<victim>\\S+), giving \\S+ the evil eye\\.$",
+                "pattern":"^(?<caller>\\S+) stares at (?<victim>\\S+), giving \\S+ the evil eye\\.$",
                 "type":"regex"
               }
             ],
@@ -94,153 +94,6 @@
           }
         ]
       }
-    ]
-  },
-  {
-    "name":"Generic",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Alchemist",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Apostate",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Bard",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Blademaster",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Depthswalker",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Druid",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Infernal",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Jester",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Magi",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Monk",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Occultist",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Paladin",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Pariah",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Psion",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Runewarden",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Sentinel",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Serpent",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Shaman",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Sylvan",
-    "isFolder":"yes",
-    "children":[
-
-    ]
-  },
-  {
-    "name":"Unnamable",
-    "isFolder":"yes",
-    "children":[
-
     ]
   }
 ]
