@@ -1,0 +1,866 @@
+[
+       {
+              "name": "Agoraphobia",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+) is gripped with fear, staring out with terrified eyes\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'agoraphobia')"
+       },
+       {
+              "name": "Asleep",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+)'s eyes close suddenly as \\S+ falls asleep\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) tosses back and forth in restless slumber\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": ""
+       },
+       {
+              "name": "Attended",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^\\S+ glows with an emerald hue and snaps \\S+ fingers at (?<victim>\\S+)\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": ""
+       },
+       {
+              "name": "Awake",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+) wakes up with a gasp of pain\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) opens \\S+ eyes and stretches languidly, a smile on \\S+ face\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) opens \\S+ eyes and yawns mightily\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) awakens with a start\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) opens \\S+ eyes and yawns mightily\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": ""
+       },
+       {
+              "name": "Bcry",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#55ffff",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+) falls to \\S+ knees and clutches \\S+ ears as the shaft of sound strikes \\S+\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": ""
+       },
+       {
+              "name": "Bees",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "yes",
+              "multilineDelta": "1",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^The bees sting (?<victim>\\S+) into paralysis\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": ""
+       },
+       {
+              "name": "Blindness",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+) blinks slowly, and begins to tremble\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": ""
+       },
+       {
+              "name": "Claustrophobia",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+) begins to pant in terror\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'claustrophobia')"
+       },
+       {
+              "name": "Confusion",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+) looks about bemusedly\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'confusion')"
+       },
+       {
+              "name": "Darkshade",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+) stiffens suddenly, \\S+ features a masque frozen in agony\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) lets out a piercing scream, as if wounded by the very sunlight\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'darkshade')"
+       },
+       {
+              "name": "Deafness",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "yes",
+              "multilineDelta": "1",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "A brief look of concentration crosses the face of",
+                            "type": "startOfLine"
+                     },
+                     {
+                            "pattern": "A brief look of concentration crosses the face of (?<victim>\\S+)",
+                            "type": "regex"
+                     }
+              ],
+              "script": ""
+       },
+       {
+              "name": "Deafness",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "yes",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^The side of (?<victim>\\S+)'s head is lightly struck by \\S+'s rapier\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": ""
+       },
+       {
+              "name": "Dementia",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+) stares about \\S+ frenziedly, wild-eyed\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'dementia')"
+       },
+       {
+              "name": "Epilepsy",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+) begins to jerk and shake violently, foaming at the mouth\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'epilepsy')"
+       },
+       {
+              "name": "Frozen Disrupt",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+) shivers particularly intensely\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": ""
+       },
+       {
+              "name": "Hamstring Lost",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+) seems able to move more freely all of a sudden\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": ""
+       },
+       {
+              "name": "Hypersomnia",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+) suddenly appears tired all of a sudden\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'hypersomnia')"
+       },
+       {
+              "name": "Impatience",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+) shuffles \\S+ feet in boredom\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) suddenly starts scratching at an itch like mad\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^\\S+ eyes gleaming, \\S+ smiles and quickly sings a jaunty limerick at (?<victim>\\S+)\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'impatience')"
+       },
+       {
+              "name": "Masochism",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+) drives a clenched fist into \\S+ gut\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) smiles as \\S+ rams \\S+ fist into \\S+ jaw\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^With the heel of \\S+ palm, (?<victim>\\S+) smacks \\S+ upside the head\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) uses \\S+ \\S+ foot to stomp on \\S+ \\S+ as hard as possible\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'masochism')"
+       },
+       {
+              "name": "Mickey",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+) pops a mickey into \\S+ mouth\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": ""
+       },
+       {
+              "name": "Nairat",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^Ethereal bonds flash forth to bind (?<victim>\\S+) as \\S+ gaze falls upon a nairat rune\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": ""
+       },
+       {
+              "name": "Nausea",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+) doubles over, vomiting violently\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": "raiseEvent('iniquity', 'confirm', matches.victim, 'nausea')"
+       },
+       {
+              "name": "Nausea",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+) sways unsteadily as \\S+ face turns an unpleasant shade of green\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'nausea')"
+       },
+       {
+              "name": "Paralysis",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^Horror overcomes (?<victim>\\S+)'s face as \\S+ body stiffens into paralysis\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) stiffens suddenly, \\S+ features a masque frozen in agony\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+)'s body stiffens rapidly with paralysis\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^The body of (?<victim>\\S+) locks in paralysis as \\S+ directs a short burst of arcane power in \\S+ direction\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^Lunging to the side, \\S+ brings \\S+ shield around to smash into the spine of (?<victim>\\S+)\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^\\S+ recites an epic tale of the heroism of Nicator to (?<victim>\\S+)\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^Horror overcomes the face of (?<victim>\\S+) as \\S+ body locks in paralysis\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+)'s limbs suddenly lock up\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'paralysis')"
+       },
+       {
+              "name": "Paranoia",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^The raven dives at (?<victim>\\S+) and pulls up short, making \\S+ uneasy\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'paranoia')"
+       },
+       {
+              "name": "Peace",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+)'s eyes are filled with compassion and peace\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'peace')"
+       },
+       {
+              "name": "Prone",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^Sweeping out with a blade hand, \\S+ strikes at the back of (?<victim>\\S+)'s knee\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^Drawing an enormous breath, \\S+ exhales, expelling a gale of wind with such force that (?<victim>\\S+) is knocked over\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) is knocked forcefully off \\S+ feet by the impact of \\S+'s huge tail\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+)'s eyes close suddenly as \\S+ falls asleep\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) is knocked off \\S+ feet by the heaving ground\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^\\S+ throws \\S+ palms forward, releasing a stream of deadly blue light to cripple (?<victim>\\S+)\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^You hear two loud snaps and see (?<victim>\\S+) fall to the ground\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^The staff sweeps the legs out from under (?<victim>\\S+), sending \\S+ sprawling\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^\\S+ drops low, tangling .+ with the legs of (?<victim>\\S+) and sending \\S+ sprawling\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^\\S+ drops to the floor and sweeps \\S+ legs round at (?<victim>\\S+)\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) slips on a thin layer of fluid, \\S+ feet flying out from under \\S+\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^Water thunders down upon (?<victim>\\S+), driving \\S+ relentlessly to \\S+ knees\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^The \\S+ leg of (?<victim>\\S+) buckles under the impact, and \\S+ goes sprawling\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": " ^\\S+ lunges downward, slamming the edge of .* into the shins of (?<victim>\\S+)\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^Sweeping out with a blade hand, \\S+ strikes at the back of (?<victim>\\S+)'s knee\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) is flung violently from \\S+ feet\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) has already fallen to the ground\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) is swept off \\S+ feet by the blast\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^A mighty, bestial roar from \\S+ leaves (?<victim>\\S+) looking dazed\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) goes down in a tangle of limbs as \\S+ legs are swept out from under \\S+\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": ""
+       },
+       {
+              "name": "Slickness",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "yes",
+              "multilineDelta": "1",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^The protective coating covering the skin of (?<victim>\\S+) sloughs off\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'slickness')"
+       },
+       {
+              "name": "Snake Bite",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^An .* sinks its fangs into the neck of (?<victim>\\S+), injecting a potent dose of toxin\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^A .* sinks its fangs into the neck of (?<victim>\\S+), injecting a potent dose of toxin\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'fratricide')"
+       },
+       {
+              "name": "Stupidity",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^Tears fill (?<victim>\\S+)'s eyes and begin to slowly run down (?<victim>\\S+) face\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) flaps (?<victim>\\S+) arms madly\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) stumbles and pokes (?<victim>\\S+) in the eye\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) makes a strangled meowing noise and quickly shuts up, blushing\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) picks (?<victim>\\S+) nose absently\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) breaks down and sobs uncontrollably\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) gets down on one knee and serenades the world\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) falls to his knees in worship\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) grunts a bit and then lets out a loud \\\"OINK\\!\\\"$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) wails like an old woman\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) moans, holding his head\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^You cast a net of stupidity over (?<victim>\\S+)'s mind\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) twitches spasmodically\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) fondles \\S+ absently\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) lets out a loud, long \\\"MOOOOOOOOOOO\\!\\\"$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) attempts to do a standing backflip, but merely stumbles over \\S+ own feet\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'stupidity')"
+       },
+       {
+              "name": "Target Standing",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^(?<victim>\\S+) stands up\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) rolls smoothly back to \\S+ feet\\.$",
+                            "type": "regex"
+                     },
+                     {
+                            "pattern": "^(?<victim>\\S+) pushes off the ground, coming back up into a guard position\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": ""
+       },
+       {
+              "name": "Trample",
+              "isActive": "yes",
+              "isFolder": "no",
+              "multiline": "no",
+              "multilineDelta": "0",
+              "matchall": "no",
+              "filter": "no",
+              "fireLength": "0",
+              "highlight": "no",
+              "highlightFG": "#ff0000",
+              "highlightBG": "#ffff00",
+              "patterns": [
+                     {
+                            "pattern": "^.+ (crushes|pulverises|smashes|breaks) the (.+) of (?<victim>\\S+)\\.$",
+                            "type": "regex"
+                     }
+              ],
+              "script": ""
+       }
+]

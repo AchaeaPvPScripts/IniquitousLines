@@ -1,0 +1,190 @@
+[
+  {
+    "name": "Weariness",
+    "isActive": "yes",
+    "isFolder": "no",
+    "multiline": "no",
+    "multielineDelta": "0",
+    "matchall": "no",
+    "filter": "no",
+    "fireLength": "0",
+    "highlight": "no",
+    "highlightFG": "#ff0000",
+    "highlightBG": "#ffff00",
+    "patterns": [
+      {
+        "pattern": "^(?<victim>\\S+) suddenly sways, \\S+ eyes drooping as \\S+ sags\\.$",
+        "type": "regex"
+      }
+      
+    ],
+    "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'weariness')"
+  },
+  {
+    "name": "Impatience",
+    "isActive": "yes",
+    "isFolder": "no",
+    "multiline": "no",
+    "multielineDelta": "0",
+    "matchall": "no",
+    "filter": "no",
+    "fireLength": "0",
+    "highlight": "no",
+    "highlightFG": "#ff0000",
+    "highlightBG": "#ffff00",
+    "patterns": [
+      {
+        "pattern": "^(?<victim>\\S+) gasps a great lungful of air, \\S+ face flushing with sudden colour\\.$",
+        "type": "regex"
+      }
+      
+    ],
+    "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'impatience')"
+  },
+  {
+    "name": "Epilepsy",
+    "isActive": "yes",
+    "isFolder": "no",
+    "multiline": "no",
+    "multielineDelta": "0",
+    "matchall": "no",
+    "filter": "no",
+    "fireLength": "0",
+    "highlight": "no",
+    "highlightFG": "#ff0000",
+    "highlightBG": "#ffff00",
+    "patterns": [
+      {
+        "pattern": "^As the logograph becomes fully formed it burns with a terrible crimson light, and (?<victim>\\S+) recoils back from its arcane brilliance\\.$",
+        "type": "regex"
+      },
+      {
+        "pattern":"^The glowing logograph upon the brow of (?<victim>\\S+) suddenly explodes into searing red light, winking out almost immediately\\.$",
+        "type":"regex"
+      }
+      
+    ],
+    "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'epilepsy')"
+  },
+  {
+    "name": "Haemophilia",
+    "isActive": "yes",
+    "isFolder": "no",
+    "multiline": "no",
+    "multielineDelta": "0",
+    "matchall": "no",
+    "filter": "no",
+    "fireLength": "0",
+    "highlight": "no",
+    "highlightFG": "#ff0000",
+    "highlightBG": "#ffff00",
+    "patterns": [
+      {
+        "pattern": "^Even as the logograph becomes fully formed it leaps from the air to (?<victim>\\S+), ephemeral claws plunging into \\S+ chest\\.$",
+        "type": "regex"
+      },
+      {
+        "pattern":"^Ephemeral claws suddenly thrust from the chest of (?<victim>\\S+), their ghostly edges slicing and rending\\.$",
+        "type":"regex"
+      }
+      
+    ],
+    "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'haemophilia')"
+  },
+  {
+    "name": "Asthma",
+    "isActive": "yes",
+    "isFolder": "no",
+    "multiline": "no",
+    "multielineDelta": "0",
+    "matchall": "no",
+    "filter": "no",
+    "fireLength": "0",
+    "highlight": "no",
+    "highlightFG": "#ff0000",
+    "highlightBG": "#ffff00",
+    "patterns": [
+      {
+        "pattern": "^As the logograph becomes fully formed it leaps for (?<victim>\\S+), ephemeral fangs closing about \\S+ throat\\.$",
+        "type": "regex"
+      },
+      {
+        "pattern":"^(?<victim>\\S+) coughs, \\S+ face starting to turn blue\\.$",
+        "type":"regex"
+      }
+      
+    ],
+    "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'asthma')"
+  },
+  {
+    "name": "Addiction",
+    "isActive": "yes",
+    "isFolder": "no",
+    "multiline": "no",
+    "multielineDelta": "0",
+    "matchall": "no",
+    "filter": "no",
+    "fireLength": "0",
+    "highlight": "no",
+    "highlightFG": "#ff0000",
+    "highlightBG": "#ffff00",
+    "patterns": [
+      {
+        "pattern": "^Something undulates grotesquely within the stomach of (?<victim>\\S+), and a ravenous gleam enters \\S+ eyes\\.$",
+        "type": "regex"
+      },
+      {
+        "pattern":"^Something writhes within the stomach of (?<victim>\\S+), \\S+ face contorting in a strangely hungry expression\\.$",
+        "type":"regex"
+      }
+      
+    ],
+    "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'addiction')"
+  },
+  {
+    "name": "Clumsiness",
+    "isActive": "yes",
+    "isFolder": "no",
+    "multiline": "no",
+    "multielineDelta": "0",
+    "matchall": "no",
+    "filter": "no",
+    "fireLength": "0",
+    "highlight": "no",
+    "highlightFG": "#ff0000",
+    "highlightBG": "#ffff00",
+    "patterns": [
+      {
+        "pattern": "^As the logograph becomes fully formed it suddenly shatters, (?<victim>\\S+) staggering drunkenly backwards\\.$",
+        "type": "regex"
+      },
+      {
+        "pattern":"^(?<victim>\\S+) staggers suddenly, eyes rolling back in \\S+ skull\\.$",
+        "type":"regex"
+      }
+      
+    ],
+    "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'clumsiness')"
+  },
+  {
+    "name": "Scytherus",
+    "isActive": "yes",
+    "isFolder": "no",
+    "multiline": "no",
+    "multielineDelta": "0",
+    "matchall": "no",
+    "filter": "no",
+    "fireLength": "0",
+    "highlight": "no",
+    "highlightFG": "#ff0000",
+    "highlightBG": "#ffff00",
+    "patterns": [
+      {
+        "pattern": "^The logograph is still solidifying as it leaps from the air to (?<victim>\\S+), an insubstantial stinger rising and falling thrice in terrible succession before the logograph is gone\\.$",
+        "type": "regex"
+      }
+      
+    ],
+    "script": "raiseEvent('iniquity', 'afflict', matches.victim, 'scytherus')"
+  }
+]
